@@ -42,7 +42,7 @@ function App() {
       if (kind === "secret")
         oscillator.frequency.exponentialRampToValueAtTime(660, now + 0.14);
       gain.gain.setValueAtTime(0.0001, now);
-      gain.gain.exponentialRampToValueAtTime(0.025, now + 0.01);
+      gain.gain.exponentialRampToValueAtTime(0.125, now + 0.01);
       gain.gain.exponentialRampToValueAtTime(
         0.0001,
         now + (kind === "secret" ? 0.25 : 0.09),
