@@ -8,6 +8,7 @@ import youtubeIcon from "./assets/social/youtube.svg";
 import xIcon from "./assets/social/x.svg";
 import steamIcon from "./assets/social/steam.svg";
 import ygpIcon from "./assets/social/ygp.png";
+import githubIcon from "./assets/social/github.svg";
 
 const icons: Record<string, string> = {
   Twitch: twitchIcon,
@@ -15,6 +16,7 @@ const icons: Record<string, string> = {
   Twitter: xIcon,
   Steam: steamIcon,
   YGP: ygpIcon,
+  GitHub: githubIcon,
 };
 
 function App() {

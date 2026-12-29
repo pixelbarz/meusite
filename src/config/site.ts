@@ -4,4 +4,5 @@ export const platforms = [
   { name: "Twitter", url: "https://x.com/pixelbarz" },
   { name: "Steam", url: "https://steamcommunity.com/id/pixelbarz/" },
   { name: "YGP", url: "https://yourgamerprofile.com/pixelbarz" },
+  { name: "GitHub", url: "https://github.com/pixelbarz" },
 ];
